@@ -13,7 +13,7 @@ Reference Papers:
 - Dynamic Background Reconstruction (DBR) for ISTD (2023)
 - Region-Adaptive Clutter Rejection for Sea-Based IRST
 
-Author: Research Implementation
+Author: Hardik
 Date: 2025
 """
 
